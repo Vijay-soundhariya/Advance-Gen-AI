@@ -1,0 +1,8 @@
+{
+  "name": "Remix LangChain Tool Loop Agent API",
+  "description": "An API and tool-loop agent using OpenAI gpt-5-mini with DuckDuckGo, Wikipedia, Arxiv, and PubMed tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
